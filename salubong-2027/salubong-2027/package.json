@@ -1,0 +1,6 @@
+{
+  "name": "salubong-2027",
+  "private": true,
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "@neondatabase/serverless": "^1.2.2" }
+}
